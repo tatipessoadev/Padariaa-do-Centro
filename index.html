@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PADOKA DO CENTRO</title>
+    
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+
+    
+    <header class="main.header">
+        <img src="image/logotipo.jpg"   alt="Logotipo da Empresa" class="header-logotipo">
+        
+    </header>
+    <form>
+        <h1>PADOKA DO CENTRO</h1>
+
+        <nav>
+            <a href="contato.html" target="_blank">Contatos</a>
+            <a href="pedidos.html" target="_blank">Pedidos</a>
+            <a href="feedback.html" target="_blank">Feedback</a>
+            <a href="cadastro.html" target="_blank">Cadastro</a>
+        </nav>
+    
+        <h3>Sobre Nós</h3>
+        <p>Fundada em 1980, o estabelecimento começou com o sonho da Dona Maria.
+        <p>Desde de pequena e passando de gerações, aprendeu a fazer pães e docinhos como beliscão, crostole entre outros de sua especialidade.</p> 
+        <p>Foi com esse prazer em estar na cozinha e fazendo muitas coisas que as pessoas gostava e muitas vezes pedia para ela fazer, que surgiu a padaria e segue até hoje.</p>
+
+        <h3>Nossos Diferenciais</h3>
+        <p>Está na produção com carinho, assim como teve início as produções. 
+        <p>Com matéria prima da melhor qualidade para não deixar a desejar. O atendimento que também não tem como deixar de fora desse contesto, pois é essencial para conquistar novos clientes e manter por anos a fidelidade dos que dá a preferência.</p>
+
+        <h3>Como são feitos nossos produtos</h3>
+        <p>Nossos produtos são desenvolvidos com receitas de gerações da nossa família, com muita atencão e delicadeza em cada detalhe da produção para que sejam entregues com alta qualidade e sabor.</p>
+
+        <h2>Produtos estrelas da nossa padaria</h2>
+
+        <section id="estrelas">
+             <ul>
+                <li >Pão</li>
+                <li>Crostole</li>
+                <li>Sonho</li>
+                <li>Broa</li>
+                <li>Bolo</li>
+
+            </ul>
+
+        </section>       
+       
+
+        <h2>Nosso Cardápio</h2>
+
+        <section class="caixa1">
+            <section class="caixa2">Pão Francês R$1.00</section>
+            <section class="caixa2">Pão integral R$1.50</section>
+            <section class="caixa2">Pão Doce R$2.00</section>
+            <section class="caixa2">Coxinha R$5.00</section>
+            <section class="caixa2">Esfirra R$5.00</section>
+            <section class="caixa2">Empada R$6.00</section>
+            <section class="caixa2">Quiche R$6.00</section>
+
+        </section>
+
+        <section class="caixa-pai-receita">
+                <section class="caixa-filho-receita">
+                    <h3>Receita de Pães</h3>
+                    <p><strong>Pão Caseiro</strong></p>
+                    <p>Feito com farinha de trigo e água</p>
+                </section>
+        </section>   
+
+        
+        <table border="3">
+
+            <tr>
+                <th>Categoria</th>
+                <th>Produtos</th>
+                <th>Descrição</th>
+                <th>Preço</th>
+                <th>Ações</th>
+                <th>Saiba Mais</th>
+            </tr>
+                        
+            <tr>
+                <td>Pães</td>
+                <td>Pão Francês</td>
+                <td>Tradicional</td>
+                <td>R$ 1.00</td>
+                <td><button type="button" class="comprar" data-produto="Pão Francês" data-preco="1.00">comprar</button></td>
+                <td><button class="saiba-mais" onclick="alert('O produto estrela da nossa padaria')">Saiba Mais</button></td>
+            </tr>
+
+            <tr>
+                <td>Pães</td>
+                <td>Pão integral</td>
+                <td>trigo integral</td>
+                <td>R$ 1.50</td>
+                <td><button type="button" class="comprar" data-produto="Pão Integral" data-preco="1.50">comprar</button></td>
+                <td><button class="saiba-mais" onclick="alert('um dos itens mais pedidos da cidade')">Saiba Mais</button></td>
+            </tr>
+
+            <tr>
+                <td>Pães</td>
+                <td>Pão Doce</td>
+                <td>trigo branca</td>
+                <td>R$ 2.00</td>
+                <td><button type="button" class="comprar" data-produto="pão doce" data-preco="2.00">comprar</button></td>
+                <td><button class="saiba-mais" onclick="alert('Pão Doce para adoçar seu dia')">Saiba Mais</button></td>
+            </tr>
+            
+            <tr>
+                <td>Salgados</td>
+                <td>Coxinha</td>
+                <td>recheio - frango c/ catupiry</td>
+                <td>R$ 5.00</td>
+                <td><button type="button" class="comprar" data-produto="Coxinha" data-preco="5.00">comprar</button></td>
+                <td><button class="saiba-mais" onclick="alert('Coxinha sequinha e leve')">Saiba Mais</button></td>
+            </tr>
+
+            <tr>
+                <td>Salgados</td>
+                <td>Esfirra</td>
+                <td>Recheio- carne c/ queijo</td>
+                <td>R$ 5.00</td>
+                <td><button type="button" class="comprar" data-produto="esfirra" data-preco="6.00">comprar</button></td>
+                <td><button class="saiba-mais" onclick="alert('Esfirra sequinha e recheada')">Saiba Mais</button></td>
+            </tr>
+        
+            <tr>
+                <td>Salgado</td>
+                <td>Empada</td>
+                <td>Recheio frango c/ catupiry</td>
+                <td>R$ 6.00</td>
+                <td><button type="button" class="comprar" data-produto="Empada" data-preco="6.00">comprar</button></td>
+                <td><button class="saiba-mais" onclick="alert('A melhor empada que você já comeu')">Saiba Mais</button></td>
+            </tr>
+
+            <tr>
+                <td>Salgado</td>
+                <td>Quiche</td>
+                <td>Recheio alho poró c/ catupiry</td>
+                <td>R$ 6.00</td>
+                <td><button type="button" class="comprar" data-produto="Quiche" data-preco="6.00">comprar</button></td>
+                <td><button class="saiba-mais" onclick="alert('Quiche exclusivo da padaria')">Saiba Mais</button></td>
+            </tr>
+
+        </table>
+
+        <section class="carrinho">
+            <h2>Seu carrinho</h2>
+            <ul id="listacarrinho"></ul>
+            <p><strong>Total: </strong>R$ <span id="totalCarrinho">0.00</span></p>
+
+            <button class="limparCarrinho">Limpar carrinho</button>
+
+        </section>
+
+
+        <section id="pedido-padaria">
+            <h2>Calculadora de itens de Padaria</h2>
+
+            <Section>
+                <label>Quantidade de Pão Francês
+                    <input type="number" id="qtdPaoFrances"  value="0">
+                </label>
+                <button type="button" onclick="calcularItem('PaoFrances', 1.00, 'qtdPaoFrances', 'resPaoFrances')">calcular</button>
+                <p id="resPaoFrances"></p>
+            </section>
+
+            <section>
+                <label>Quantidade de Pão Integral
+                    <input type="number" id="qtdPaoIntegral"  value="0">
+                </label>
+                <button type="button" onclick="calcularItem('PaoIntegral', 1.50, 'qtdPaoIntegral', 'resPaoIntegral')">calcular</button>
+                <p id="resPaoIntegral"></p>
+            </section>
+
+            <Section>
+                <label>Quantidade de Pão Doce        
+                    <input type="number" id="qtdPaoDoce"  value="0">
+                </label>
+                <button type="button" onclick="calcularItem('PaoDoce', 2.00, 'qtdPaoDoce', 'resPaoDoce')">calcular</button>
+                <p id="resPaoDoce"></p>
+            </section>
+
+            <section>
+                <label>Quantidade de Coxinhas
+                    <input type="number" id="qtdCoxinha"  value="0">
+                </label>
+                <button type="button" onclick="calcularItem('Coxinha', 5.00, 'qtdCoxinha', 'resCoxinha')">calcular</button>
+                <p id="resCoxinha"></p>
+            </section>
+
+            <section>
+                <label>Quantidade de Esfirras
+                    <input type="number" id="qtdEsfirra"  value="0">
+                <label>
+                <button type="button" onclick="calcularItem('Esfirra', 5.00, 'qtdEsfirra', 'resEsfirra')">calcular</button>
+                <p id="resEsfirra"></p>
+            </section>
+            
+            <section>
+                <label>Qauntodade de Empadas
+                    <input type="number" id="qtdEmpada"  value="0">
+                </label>
+                <button type="button" onclick="calcularItem('Empada', 6.00, 'qtdEmpada', 'resEmpada')">calcular</button>
+                <p id="resEmpada"></p>
+            </section>
+            
+            <section>
+                <label>Quantidade de Quiche
+                    <input type="number" id="qtdQuiche"  value="0">
+                </label>
+                <button type="button" onclick="calcularItem('Quiche', 6.00, 'qtdQuiche', 'resQuiche')">calcular</button>
+                <p id="resQuiche"></p>
+            </section>
+
+        </section>
+                 
+
+        <section class="grid-galeria">
+            <img class="galeria" src="image/pao-frances.jpg" alt="pão frances Tradicional">
+            <img class="galeria" src="image/pao-frances-integral.jpg" alt="pão francês integral">
+            <img class="galeria" src="image/pao-doce.jpg" alt="pão doce">
+            <img class="galeria" src="image/Coxinha.jpg" alt="Coxinha">
+            <img class="galeria" src="image/esfirra.jpg" alt="esfirra">
+            <img class="galeria" src="image/empada.jpg" alt="empada">
+            <img class="galeria" src="image/quiche.jpg" alt="quiche">
+        </section>
+
+
+        <section>
+            <iframe src="https://www.youtube.com/embed/QP_H8A06BGo?si=SgnSJGFFlZe7XAxP" frameborder="0" width="300" height="190"></iframe>
+        </section>
+   
+        <h2>Horários de Funcionamento</h2>
+
+        <table class="horarios" border="2">
+
+            <tr>
+                <th>Dias</th>
+                <th>Horários</th>
+            </tr>
+            <tr>
+                <td>Domingo e feriados</td>
+                <td>5:30 ás 13:00</td>
+            </tr>
+            <tr>
+                <td>Segunda á Sábado</td>
+                <td>5:30 ás 22:00</td>
+            </tr>
+        
+        </table>
+
+        <section>
+            <h2>O que dizem nossos clientes</h2>
+            <section class="cards">
+                <Section class="card">"O melhor pão da região."<section class="stars"><br>★★★★★</section><br><strong>Thamyres P.</strong></section>
+                <section class="card">"Pão macio e saboro, não tem igual." <section class="stars"><br>★★★★★</section><br><strong>Henrique B.</strong></section>
+                <section class="card">"Toda hora tem pão quentinho."<section class="stars"><br>★★★★★</section><br><strong>Ana Maria C.</strong></section>
+
+            </section>
+
+        </section>
+
+        <Footer class="main-footer"><strong>
+        <address>
+        <p><strong>Localização:</strong><a href="https://www.google.com/maps/place/Di+Pietro+-+Unidade+01/@-23.0503623,-47.8389107,17z/data=!3m1!4b1!4m6!3m5!1s0x94c66bc2e9ef140b:0xa545778e07ee1588!8m2!3d-23.0503623!4d-47.8363358!16s%2Fg%2F11trrs2_39?entry=ttu&g_ep=EgoyMDI1MTAxMy4wIKXMDSoASAFQAw%3D%3D" target="blanck">Rua dos jasmins, 100 - centro - Laranjal Paulista-SP</a></p>
+        <p><Strong>Contatos: </Strong>Telefone/Whatsap>: <a href="tel">+551532830000</a> - E-mail: <a href="mailto:">padariadocentro@hotmail.com</a>
+        </address>
+        2025 Padaria do Centro. Todos os Direitos Reservados.
+        </Footer></strong>
+        
+    </form>
+
+   
+
+  <script src="script-padaria.js"></script>   
+</body>
+</html>

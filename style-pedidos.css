@@ -1,0 +1,64 @@
+body{
+    background-color: #c0977d;
+    line-height: 0px;
+    text-align: center;
+    margin: 20px;
+    color:brown; 
+}
+
+h2{
+    padding: 5px;
+}
+
+h3{
+    margin: 30px;
+}
+
+form{
+    max-width: 30%;
+    border: 1px solid brown;
+    border-radius: 20px;
+    background-color:rgb(238, 209, 192);
+    padding: 2%;;
+    margin: auto;
+}
+
+fieldset{
+    border: 1px solid brown;
+    border-radius: 20px;
+    margin: 2px
+
+}
+
+button{
+    border-radius: 10px;
+    padding: 8px;
+    background-color: brown;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: white;
+}
+
+input{
+    border: 1px solid brown;
+}
+
+button:active{
+    transform: translateY(2px);
+}
+
+#btnwpp {
+    width: 90px;
+    height: 90px;
+    position: fixed;
+    left: 90%;
+    bottom: 50%;
+}
+
+#btnwpp:hover {
+    transform: scale(1.1);
+
+}
+

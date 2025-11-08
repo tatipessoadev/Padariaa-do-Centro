@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="style-pedidos.css">
+</head>
+<body>
+    <h2>Preencha o formulário</h2>
+    <form>
+        <label for="Nome"></label>
+        <p>Nome Completo <input type="text" id="Nome" placeholder="Digite seu nome aqui"></p>
+
+        <label for="E-mail"></label>
+        <p>E-mail <input type="text" id="email" placeholder="email"></p> 
+
+        <label for="Telefone"></label> 
+        <p>Telefone <input type="text" id="Telefone" placeholder="Telefone"></p>
+        <p></p>
+        
+        <label for="Assunto">Assunto
+            <select name="Assunto" id="select">
+                <option value="">Seleciona...</option>
+                <option value="Elogio">ELEGIO</option>
+                <option value="Reclamação">RECLAMAÇÃO</option>
+                <option value="Sugestões">SUGESTÕES</option>
+                <option value="outros">OUTROS</option>
+            </select>
+        </label>
+        <P></P>
+        
+        <label for="mensagem" id="mensagem"> Mensagem
+            <p></p>
+        <textarea rows="8" cols="50" required="10" placeholder="Digite seu texto aqui..."></textarea>
+        </LABEL> 
+        <p></p>
+
+        <button id="submit">Enviar</button>
+                
+    </form>
+    <script src="script-form.js"></script>
+</body>
+</html>

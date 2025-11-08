@@ -1,0 +1,311 @@
+h1{
+    color:rgb(238, 209, 192);
+    background-color:#a06e5f;
+    text-align: center;
+    font-family: sans-serif;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+h2, h3{
+    text-decoration: underline;
+    font-size: 19px;
+}
+
+.header-logotipo {
+    border: 2px solid brown;
+    border-radius: 20px;
+    height: 200px;
+    width: 100px;
+ 
+    
+}
+
+.caixa-pai-receita {
+    background-color:rgb(238, 209, 192);
+    border: 2px solid brown;
+    border-radius: 10px;
+    bottom: 18px;
+    height: 160px;
+
+}
+
+.caixa-filho-receita {
+    color: rgb(238, 209, 192);
+    background-color: #a06e5f;
+    border: 2px solid brown;
+    border-radius: 10px;
+    padding: 5px;
+    height: 130px;
+    
+       
+}
+    
+body{
+    background-color:#c0977d;
+    text-align: center;
+    font-size: 17px;
+    color: brown; 
+    
+}
+
+nav, nav a{
+    color: brown;
+    text-decoration: none;
+    background-color:#a06e5f; 
+    margin:15px;
+    font-family: sans-serif;
+    padding: 5px;
+    font-weight: bold;  
+    font-size: 19px; 
+}
+
+nav a:hover{
+    color:rgb(238, 209, 192)
+}
+
+p {
+    line-height: 1.2px;
+    font-size: 16px;
+}
+
+.caixa1 {
+    display: flex;
+    border-radius: 10px;
+    justify-self: center;
+    
+}
+
+.caixa2 {
+    background-color: rgb(238, 209, 192);
+    border: 2px solid white;
+    border-radius: 10px;
+    width: 5%;
+    justify-content: center;
+    padding: 10px;
+    margin: 5px;
+    text-align: center;
+    margin-left: 4%;
+}
+
+.caixa2:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.comprar, .saiba-mais, .limparCarrinho, button {
+    border-radius: 9px;
+    color: brown;
+    background-color: rgb(238, 209, 192);
+    border-color:white;
+    
+}
+
+input {
+    color: brown;
+    border: 1px solid brown;
+    border-radius: 5px;
+}
+
+.comprar:hover , .saiba-mais:hover {
+    transform: translateY(3px);
+}
+
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-self: center;
+     
+}
+
+.galeria {
+    width: 50%;
+    border: 2px solid brown;
+    border-radius: 10px;
+    margin: auto;
+
+}
+
+.galeria:hover {
+    cursor: pointer;
+    transform:scale(1.1)
+
+}
+
+table{
+    background-color: rgb(238, 209, 192);
+    width: 30%;
+    margin: auto;
+    text-align: left;
+    border: 2px solid brown;
+    border-radius: 3px;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+ul {
+    width: 5%;
+    padding-left: 50%;
+    font-size: 16px;
+}
+
+iframe{
+    border: 2px solid brown;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: brown;
+}
+
+a:hover{
+    color:rgb(238, 209, 192) 
+}
+
+.card {
+    border: 2px solid brown;
+    border-radius: 10px;
+    background-color: rgb(238, 209, 192);
+    text-align: center;
+    padding: 10px;
+    
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-self: center;
+    font-size: 16px;
+    
+}
+
+footer{
+    margin-top: 50px;
+}
+
+.stars {
+    color: #ffd700;
+    font-size: large;
+    
+}
+
+.carrinho {
+    background-color: rgb(238, 209, 192);
+    position: fixed;
+    right: 90px;   /* Alinha o elemento à esquerda */
+    top: 60px;   /* Para fixar no topo, descomente esta linha */
+    bottom: 200px;  /* Para fixar na base, descomente esta linha */
+    height: 40%;
+    width: 17%;  /* Opcional: defina uma largura */
+    white-space: nowrap;  /* Impede que o texto quebre para a próxima linha */
+    border: 2px solid brown;
+    border-radius: 20px;
+      
+}
+
+label {
+    font-size: 18px;
+    
+}
+
+@media (min-width: 400px) {
+    body{
+        margin: 0px;
+        padding: 15px;
+        font-size: 12px;
+    }
+ 
+    .horarios {
+        width: 50%;
+    }
+
+    table {
+        width: 60%;
+        text-align: center;
+    }
+
+    .caixa-filho-receita, .caixa-pai-receita {
+        margin-top: 15px;
+        left: 5px; 
+        padding-top: 5px;
+        bottom: 15px;
+    }
+
+    
+    .caixa-filho-receita {   
+        top: 162%;
+        left: 20%;
+    }
+
+    .caixa2 {
+        display: flex;
+        grid-template-columns: repeat(3, 2fr);
+        margin: 5px;
+        padding: 10px;
+        margin-left: 10px;
+        
+    }
+
+    p {
+        line-height: 1.5; 
+        
+    }
+
+    .card {
+        width: 50%;
+    }
+
+    .cards {
+        display: grid;
+                
+    }
+     
+    .header-logotipo {
+        width: 50%;
+    }
+}
+
+@media(min-width: 992px) {
+    .caixa-pai-receita {
+        position: relative; 
+        padding: 5px;
+        left:40%;  
+        width: 60%; 
+        margin-left: 25px; 
+        
+    }
+
+
+
+    .caixa-pai-receita {
+        margin: 10px;
+        top: 10px;
+        width: 20%;
+        
+    }
+
+    .caixa-filho-receita {
+        left:0
+    }
+
+    table {
+      margin-block-start: 5%;
+      width: 60%;
+    }
+
+    .caixa2 {
+        padding: 3%;
+    }
+
+    nav {
+        align-items: center;
+    }
+
+    .header-logotipo {
+        width: 200px;
+    }
+    
+}
+
